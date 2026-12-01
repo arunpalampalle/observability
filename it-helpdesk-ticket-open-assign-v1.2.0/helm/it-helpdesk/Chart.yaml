@@ -1,6 +1,0 @@
-apiVersion: v2
-name: it-helpdesk
-description: IT Helpdesk Ticketing System
-type: application
-version: 0.1.0
-appVersion: "1.0.0"
