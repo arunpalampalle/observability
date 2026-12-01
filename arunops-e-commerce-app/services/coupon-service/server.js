@@ -1,0 +1,13 @@
+const express = require('express');
+const prom = require('prom-client');
+const app = express();
+app.use(express.json({limit:'1mb'}));
+const registry = new prom.Registry();
+prom.collectDefaultMetrics({register:registry});
+const requests = new prom.Counter({name:'http_requests_total',help:'HTTP requests',labelNames:['method','route','status_code'],registers:[registry]});
+const duration = new prom.Histogram({name:'http_request_duration_seconds',help:'HTTP request duration seconds',labelNames:['method','route'],registers:[registry]});
+app.use((req,res,next)=>{const end=duration.startTimer({method:req.method,route:req.path});res.on('finish',()=>{end();requests.inc({method:req.method,route:req.path,status_code:String(res.statusCode)});});next();});
+app.get('/health',(_req,res)=>res.json({service:'coupon-service',status:'ok'}));
+app.get('/metrics',async(_req,res)=>{res.set('Content-Type',registry.contentType);res.end(await registry.metrics());});
+app.get('/api/coupons',(_req,res)=>res.json({application:'arunops.online',service:'coupon-service',displayName:'Coupon Service',status:'scaffold',message:'Discount codes endpoint is ready for domain implementation',data:[]}));
+app.listen(3000,()=>console.log('coupon-service listening on 3000'));

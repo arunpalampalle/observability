@@ -1,0 +1,9 @@
+aws_region = "ap-south-1"
+project_name = "arunops"
+environment = "dev"
+kubernetes_version = "1.33"
+# Restrict this to your own public IP/32 before apply.
+admin_cidr_blocks = ["203.0.113.10/32"]
+db_name = "arunops"
+db_username = "arunopsadmin"
+db_password = "REPLACE_WITH_A_LONG_RANDOM_PASSWORD"
