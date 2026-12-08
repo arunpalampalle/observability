@@ -19,8 +19,7 @@ This release is the **microservices foundation**, not a completed commerce produ
 
 ## Architecture
 
-![Uploading Arunops E-Commerce AWS Architecture Infographic.png…]()
-
+<img width="1672" height="942" alt="image" src="https://github.com/user-attachments/assets/fc07a728-b299-4bb2-9711-2f59e23a74e7" />
 
 `Browser -> Route 53 / ACM / ALB -> API Gateway on EKS -> domain microservices on EKS -> RDS / SQS`
 
