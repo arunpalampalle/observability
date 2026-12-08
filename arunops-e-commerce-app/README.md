@@ -19,6 +19,9 @@ This release is the **microservices foundation**, not a completed commerce produ
 
 ## Architecture
 
+![Uploading Arunops E-Commerce AWS Architecture Infographic.png…]()
+
+
 `Browser -> Route 53 / ACM / ALB -> API Gateway on EKS -> domain microservices on EKS -> RDS / SQS`
 
 Prometheus scrapes service metrics. Grafana displays metrics. OpenTelemetry traces are sent to the Collector and exported to AWS X-Ray. EKS control-plane logs are sent to CloudWatch. Install the AWS CloudWatch Observability add-on separately for pod/container logs and Container Insights.
