@@ -81,6 +81,102 @@ terraform validate
 terraform plan
 terraform apply
 ```
+# arunops.online – E-Commerce & Order Management Platform
+
+A cloud-native E-Commerce and Order Management platform designed to demonstrate **AWS DevOps, Kubernetes, Infrastructure as Code (Terraform), CI/CD, and Observability** practices.
+
+The platform is designed using a microservices architecture and deployed on Amazon EKS.
+
+---
+
+## 1. Project Architecture
+
+The project uses the following AWS services and technologies:
+
+- **Cloud Provider:** AWS
+- **Container Orchestration:** Amazon EKS
+- **Infrastructure as Code:** Terraform
+- **Containerization:** Docker
+- **Container Registry:** Amazon ECR
+- **Database:** Amazon RDS (MySQL)
+- **Messaging:** Amazon SQS
+- **Monitoring:** Prometheus & Grafana
+- **Distributed Tracing:** OpenTelemetry & AWS X-Ray
+- **Logging:** Amazon CloudWatch
+- **Ingress:** AWS Load Balancer Controller
+- **Frontend:** React / NGINX
+
+---
+
+# 2. AWS Infrastructure Provisioned Using Terraform
+
+Terraform provisions the AWS infrastructure required to deploy and operate the application.
+
+## A. Networking – Amazon VPC
+
+| Resource | Quantity / Configuration | Purpose |
+|---|---|---|
+| VPC | 1 | Network – `10.50.0.0/16` |
+| Availability Zones | 3 | Multi-AZ infrastructure |
+| Public Subnets | 3 | Public-facing infrastructure |
+| Private Subnets | 3 | EKS workers and database |
+| Internet Gateway | 1 | Internet connectivity |
+| NAT Gateway | 1 | Outbound internet access from private subnets |
+| Elastic IP | 1 | NAT Gateway public IP |
+| Route Tables | Multiple | Public/private traffic routing |
+| Route Table Associations | Multiple | Associate subnets with route tables |
+
+**Note:** One NAT Gateway is configured to reduce infrastructure costs in the learning environment. This is not a highly available NAT Gateway architecture.
+
+## B. Kubernetes – Amazon EKS
+
+| Resource | Configuration | Purpose |
+|---|---|---|
+| EKS Cluster | 1 | Kubernetes control plane |
+| Managed Node Group | 1 | Worker node management |
+| EC2 Worker Nodes | Desired: 3 | Run Kubernetes Pods |
+| Instance Type | `t3.large` | Worker node compute |
+| Minimum Nodes | 2 | Minimum node capacity |
+| Maximum Nodes | 6 | Maximum node capacity |
+| IAM Cluster Role | 1 | EKS cluster permissions |
+| IAM Node Role | 1 | Worker node permissions |
+| Security Groups | EKS-related | Cluster and node network security |
+| OIDC Provider | 1 | IAM Roles for Service Accounts (IRSA) |
+
+**Kubernetes Version:** `1.33`
+
+## C. Amazon ECR – Container Registry
+
+Terraform creates **22 ECR repositories**: one for each of the 21 microservices and one for the frontend.
+
+| No. | ECR Repository |
+|---|---|
+| 1 | api-gateway |
+| 2 | identity-service |
+| 3 | customer-service |
+| 4 | seller-service |
+| 5 | product-catalog-service |
+| 6 | category-service |
+| 7 | search-service |
+| 8 | inventory-service |
+| 9 | pricing-service |
+| 10 | cart-service |
+| 11 | wishlist-service |
+| 12 | order-service |
+| 13 | payment-service |
+| 14 | shipping-service |
+| 15 | delivery-service |
+| 16 | notification-service |
+| 17 | review-service |
+| 18 | promotion-service |
+| 19 | coupon-service |
+| 20 | invoice-service |
+| 21 | returns-service |
+| 22 | frontend |
+
+**Purpose:**
+- Build Docker images for each microservice.
+- Push container images to Amazon
 
 This provisions billable infrastructure. The example uses a single NAT Gateway to reduce cost, one RDS instance (not Multi-AZ), and two EKS worker nodes. It is a lab topology, not production HA.
 
