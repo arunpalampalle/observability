@@ -112,6 +112,9 @@ The project uses the following AWS services and technologies:
 
 # 2. AWS Infrastructure Provisioned Using Terraform
 
+<img width="2550" height="1112" alt="image" src="https://github.com/user-attachments/assets/df1c41bb-a0d5-4fe8-8974-2926081c32dd" />
+
+
 Terraform provisions the AWS infrastructure required to deploy and operate the application.
 
 ## A. Networking – Amazon VPC
