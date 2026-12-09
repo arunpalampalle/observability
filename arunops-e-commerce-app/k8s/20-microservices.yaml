@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
       - name: api-gateway
-        image: ACCOUNT_ID.dkr.ecr.REGION.amazonaws.com/arunops-dev-api-gateway:1.0.0
+        image: 125814690975.dkr.ecr.ap-south-1.amazonaws.com/arunops-dev-api-gateway:1.0.0
         imagePullPolicy: Always
         ports:
         - {name: http, containerPort: 3000}
@@ -69,7 +69,7 @@ spec:
     spec:
       containers:
       - name: identity-service
-        image: ACCOUNT_ID.dkr.ecr.REGION.amazonaws.com/arunops-dev-identity-service:1.0.0
+        image: 125814690975.dkr.ecr.ap-south-1.amazonaws.com/arunops-dev-identity-service:1.0.0
         imagePullPolicy: Always
         ports:
         - {name: http, containerPort: 3000}
@@ -123,7 +123,7 @@ spec:
     spec:
       containers:
       - name: customer-service
-        image: ACCOUNT_ID.dkr.ecr.REGION.amazonaws.com/arunops-dev-customer-service:1.0.0
+        image: 125814690975.dkr.ecr.ap-south-1.amazonaws.com/arunops-dev-customer-service:1.0.0
         imagePullPolicy: Always
         ports:
         - {name: http, containerPort: 3000}
@@ -177,7 +177,7 @@ spec:
     spec:
       containers:
       - name: seller-service
-        image: ACCOUNT_ID.dkr.ecr.REGION.amazonaws.com/arunops-dev-seller-service:1.0.0
+        image: 125814690975.dkr.ecr.ap-south-1.amazonaws.com/arunops-dev-seller-service:1.0.0
         imagePullPolicy: Always
         ports:
         - {name: http, containerPort: 3000}
@@ -231,7 +231,7 @@ spec:
     spec:
       containers:
       - name: product-catalog-service
-        image: ACCOUNT_ID.dkr.ecr.REGION.amazonaws.com/arunops-dev-product-catalog-service:1.0.0
+        image: 125814690975.dkr.ecr.ap-south-1.amazonaws.com/arunops-dev-product-catalog-service:1.0.0
         imagePullPolicy: Always
         ports:
         - {name: http, containerPort: 3000}
@@ -285,7 +285,7 @@ spec:
     spec:
       containers:
       - name: category-service
-        image: ACCOUNT_ID.dkr.ecr.REGION.amazonaws.com/arunops-dev-category-service:1.0.0
+        image: 125814690975.dkr.ecr.ap-south-1.amazonaws.com/arunops-dev-category-service:1.0.0
         imagePullPolicy: Always
         ports:
         - {name: http, containerPort: 3000}
@@ -339,7 +339,7 @@ spec:
     spec:
       containers:
       - name: search-service
-        image: ACCOUNT_ID.dkr.ecr.REGION.amazonaws.com/arunops-dev-search-service:1.0.0
+        image: 125814690975.dkr.ecr.ap-south-1.amazonaws.com/arunops-dev-search-service:1.0.0
         imagePullPolicy: Always
         ports:
         - {name: http, containerPort: 3000}
@@ -393,7 +393,7 @@ spec:
     spec:
       containers:
       - name: inventory-service
-        image: ACCOUNT_ID.dkr.ecr.REGION.amazonaws.com/arunops-dev-inventory-service:1.0.0
+        image: 125814690975.dkr.ecr.ap-south-1.amazonaws.com/arunops-dev-inventory-service:1.0.0
         imagePullPolicy: Always
         ports:
         - {name: http, containerPort: 3000}
@@ -447,7 +447,7 @@ spec:
     spec:
       containers:
       - name: pricing-service
-        image: ACCOUNT_ID.dkr.ecr.REGION.amazonaws.com/arunops-dev-pricing-service:1.0.0
+        image: 125814690975.dkr.ecr.ap-south-1.amazonaws.com/arunops-dev-pricing-service:1.0.0
         imagePullPolicy: Always
         ports:
         - {name: http, containerPort: 3000}
@@ -501,7 +501,7 @@ spec:
     spec:
       containers:
       - name: cart-service
-        image: ACCOUNT_ID.dkr.ecr.REGION.amazonaws.com/arunops-dev-cart-service:1.0.0
+        image: 125814690975.dkr.ecr.ap-south-1.amazonaws.com/arunops-dev-cart-service:1.0.0
         imagePullPolicy: Always
         ports:
         - {name: http, containerPort: 3000}
@@ -555,7 +555,7 @@ spec:
     spec:
       containers:
       - name: wishlist-service
-        image: ACCOUNT_ID.dkr.ecr.REGION.amazonaws.com/arunops-dev-wishlist-service:1.0.0
+        image: 125814690975.dkr.ecr.ap-south-1.amazonaws.com/arunops-dev-wishlist-service:1.0.0
         imagePullPolicy: Always
         ports:
         - {name: http, containerPort: 3000}
@@ -609,7 +609,7 @@ spec:
     spec:
       containers:
       - name: order-service
-        image: ACCOUNT_ID.dkr.ecr.REGION.amazonaws.com/arunops-dev-order-service:1.0.0
+        image: 125814690975.dkr.ecr.ap-south-1.amazonaws.com/arunops-dev-order-service:1.0.0
         imagePullPolicy: Always
         ports:
         - {name: http, containerPort: 3000}
@@ -663,7 +663,7 @@ spec:
     spec:
       containers:
       - name: payment-service
-        image: ACCOUNT_ID.dkr.ecr.REGION.amazonaws.com/arunops-dev-payment-service:1.0.0
+        image: 125814690975.dkr.ecr.ap-south-1.amazonaws.com/arunops-dev-payment-service:1.0.0
         imagePullPolicy: Always
         ports:
         - {name: http, containerPort: 3000}
@@ -717,7 +717,7 @@ spec:
     spec:
       containers:
       - name: shipping-service
-        image: ACCOUNT_ID.dkr.ecr.REGION.amazonaws.com/arunops-dev-shipping-service:1.0.0
+        image: 125814690975.dkr.ecr.ap-south-1.amazonaws.com/arunops-dev-shipping-service:1.0.0
         imagePullPolicy: Always
         ports:
         - {name: http, containerPort: 3000}
@@ -771,7 +771,7 @@ spec:
     spec:
       containers:
       - name: delivery-service
-        image: ACCOUNT_ID.dkr.ecr.REGION.amazonaws.com/arunops-dev-delivery-service:1.0.0
+        image: 125814690975.dkr.ecr.ap-south-1.amazonaws.com/arunops-dev-delivery-service:1.0.0
         imagePullPolicy: Always
         ports:
         - {name: http, containerPort: 3000}
@@ -825,7 +825,7 @@ spec:
     spec:
       containers:
       - name: notification-service
-        image: ACCOUNT_ID.dkr.ecr.REGION.amazonaws.com/arunops-dev-notification-service:1.0.0
+        image: 125814690975.dkr.ecr.ap-south-1.amazonaws.com/arunops-dev-notification-service:1.0.0
         imagePullPolicy: Always
         ports:
         - {name: http, containerPort: 3000}
@@ -879,7 +879,7 @@ spec:
     spec:
       containers:
       - name: review-service
-        image: ACCOUNT_ID.dkr.ecr.REGION.amazonaws.com/arunops-dev-review-service:1.0.0
+        image: 125814690975.dkr.ecr.ap-south-1.amazonaws.com/arunops-dev-review-service:1.0.0
         imagePullPolicy: Always
         ports:
         - {name: http, containerPort: 3000}
@@ -933,7 +933,7 @@ spec:
     spec:
       containers:
       - name: promotion-service
-        image: ACCOUNT_ID.dkr.ecr.REGION.amazonaws.com/arunops-dev-promotion-service:1.0.0
+        image: 125814690975.dkr.ecr.ap-south-1.amazonaws.com/arunops-dev-promotion-service:1.0.0
         imagePullPolicy: Always
         ports:
         - {name: http, containerPort: 3000}
@@ -987,7 +987,7 @@ spec:
     spec:
       containers:
       - name: coupon-service
-        image: ACCOUNT_ID.dkr.ecr.REGION.amazonaws.com/arunops-dev-coupon-service:1.0.0
+        image: 125814690975.dkr.ecr.ap-south-1.amazonaws.com/arunops-dev-coupon-service:1.0.0
         imagePullPolicy: Always
         ports:
         - {name: http, containerPort: 3000}
@@ -1041,7 +1041,7 @@ spec:
     spec:
       containers:
       - name: invoice-service
-        image: ACCOUNT_ID.dkr.ecr.REGION.amazonaws.com/arunops-dev-invoice-service:1.0.0
+        image: 125814690975.dkr.ecr.ap-south-1.amazonaws.com/arunops-dev-invoice-service:1.0.0
         imagePullPolicy: Always
         ports:
         - {name: http, containerPort: 3000}
@@ -1095,7 +1095,7 @@ spec:
     spec:
       containers:
       - name: returns-service
-        image: ACCOUNT_ID.dkr.ecr.REGION.amazonaws.com/arunops-dev-returns-service:1.0.0
+        image: 125814690975.dkr.ecr.ap-south-1.amazonaws.com/arunops-dev-returns-service:1.0.0
         imagePullPolicy: Always
         ports:
         - {name: http, containerPort: 3000}
@@ -1149,7 +1149,7 @@ spec:
     spec:
       containers:
       - name: frontend
-        image: ACCOUNT_ID.dkr.ecr.REGION.amazonaws.com/arunops-dev-frontend:1.0.0
+        image: 125814690975.dkr.ecr.ap-south-1.amazonaws.com/arunops-dev-frontend:1.0.0
         ports:
         - {name: http, containerPort: 80}
         readinessProbe:
