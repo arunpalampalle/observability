@@ -1,5 +1,64 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>arunops.online | Commerce Cloud</title><link rel="stylesheet" href="/style.css"></head>
-<body><header><b>arunops<span>.online</span></b><nav><a href="#services">Platform</a><a href="#observability">Observability</a></nav></header>
-<main><section class="hero"><div><small>CLOUD-NATIVE COMMERCE PLATFORM</small><h1>Commerce,<br><em>engineered to scale.</em></h1><p>21 independently deployable microservices on Amazon EKS.</p><a class="cta" href="#services">Explore platform</a></div><div class="orb">☁️</div></section>
-<section id="services"><small>MICROSERVICES PLATFORM</small><h2>One platform. 21 services.</h2><div id="grid" class="grid"></div></section>
-<section id="observability"><small>OPERATIONS & RELIABILITY</small><h2>Built to be observable.</h2><div class="obs"><div>📈 <b>Prometheus + Grafana</b><p>Metrics and dashboards</p></div><div>🧭 <b>OpenTelemetry</b><p>Distributed traces</p></div><div>☁️ <b>AWS CloudWatch</b><p>Platform logs and alarms</p></div></div></section></main><footer>arunops.online · E-commerce & Order Management · AWS EKS</footer><script src="/app.js"></script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ArunOps Store | Online Shopping</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="/">arunops<span>.online</span></a>
+    <nav>
+      <a href="#products">Products</a>
+      <a href="#categories">Categories</a>
+      <button id="cartButton" class="cart-button">Cart (<span id="cartCount">0</span>)</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <span class="eyebrow">WELCOME TO ARUNOPS STORE</span>
+        <h1>Everything you need.<br><em>All in one place.</em></h1>
+        <p>Discover electronics, fashion and everyday essentials.</p>
+        <a class="primary-button" href="#products">Shop now</a>
+      </div>
+      <div class="hero-art">🛍️</div>
+    </section>
+
+    <section id="categories">
+      <h2>Shop by category</h2>
+      <div class="categories">
+        <button class="category-button" data-category="All">All products</button>
+        <button class="category-button" data-category="Electronics">Electronics</button>
+        <button class="category-button" data-category="Fashion">Fashion</button>
+        <button class="category-button" data-category="Accessories">Accessories</button>
+      </div>
+    </section>
+
+    <section id="products">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">OUR COLLECTION</span>
+          <h2>Explore products</h2>
+        </div>
+        <input id="searchInput" type="search" placeholder="Search products...">
+      </div>
+
+      <p id="message" class="message">Loading products...</p>
+      <div id="productGrid" class="product-grid"></div>
+    </section>
+
+    <section id="cartSection" class="cart-section" hidden>
+      <h2>Your shopping cart</h2>
+      <div id="cartItems"></div>
+      <h3 id="cartTotal"></h3>
+      <button id="clearCart" class="secondary-button">Clear cart</button>
+    </section>
+  </main>
+
+  <footer>© 2026 arunops.online · Powered by Amazon EKS</footer>
+  <script src="/app.js"></script>
+</body>
+</html>
